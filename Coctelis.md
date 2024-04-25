@@ -3,6 +3,15 @@
 
 ¡Bienvenido/a al repositorio de Coctelis! Aquí encontrarás todo lo relacionado con el desarrollo de nuestra aplicación móvil que te permite explorar, guardar y conocer recetas de tragos y cócteles.
 
+[Integrantes](https://github.com/MarianelaAgostini/ISPC2024?tab=readme-ov-file#integrantes)
+- Agostini, Marianela
+- Azaranka, Viktoryia
+- Chapela, Francisco
+- Corral, Martín
+- Gambone, Joaquín
+- Luna, Fabio
+- Villalba, Germán
+
 [Descripción](https://github.com/MarianelaAgostini/ISPC2024?tab=readme-ov-file#descripción)
 Coctelis es una aplicación móvil y página web diseñada para entusiastas de los tragos y cócteles, donde podrás descubrir una amplia variedad de recetas categorizadas para satisfacer tu sed de creatividad. Además, los usuarios registrados tienen la ventaja de beneficiarse con recetas que se comparte dentro de la aplicación, dar a conocer sus propias creaciones y una tienda web para conseguir todos los elementos necesarios para crear sus propios tragos..
 
@@ -16,6 +25,9 @@ Guardar tu receta en la aplicación.
 Revisión de recetas por parte de la comunidad.
 Tienda web para compras de objetos para elaborar sus propios tragos.
 Interfaz de usuario amigable y atractiva.
+
+[Repositorio anterior](https://github.com/MarianelaAgostini/ISPC2024?tab=readme-ov-file#repositorio-anterior)
+https://github.com/CelesteJohanna92/Movil_ISPC2023.git
 
 [Capturas de Plantillas - muesta de algunas plantillas de la aplicación.](https://github.com/MarianelaAgostini/ISPC2024?tab=readme-ov-file#capturas-de-plantillas---muesta-de-algunas-plantillas-de-la-aplicación)
 
