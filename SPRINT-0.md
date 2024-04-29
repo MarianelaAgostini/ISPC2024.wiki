@@ -18,3 +18,6 @@ Reunión para evaluar el progreso con el sprint y reorganizarnos como equipo en 
 ### **(28-04) Revisión y evaluación del progreso del sprint**
 
 Nos reunimos para revisar y evaluar el progreso del sprint, asegurándonos de que se hayan cumplido todas las tareas planificadas y resolviendo cualquier problema o desafío que haya surgido durante el proceso.
+
+### **(28‐04) SE REALIZA REUNION PARA ACTUALIZACION DE ISSUES.**
+
