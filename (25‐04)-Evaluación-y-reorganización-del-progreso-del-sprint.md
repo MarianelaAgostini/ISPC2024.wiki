@@ -1,1 +1,0 @@
-Reunión para evaluar el progreso con el sprint y reorganizarnos como equipo en cuanto a tareas faltantes.
