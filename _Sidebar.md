@@ -1,1 +1,0 @@
-(28-04) Se realiza reunion para actualizar las Issues.
