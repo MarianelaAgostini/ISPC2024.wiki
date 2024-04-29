@@ -1,1 +1,0 @@
-Surgen nuevas ideas por los que se actualizan las Issues
