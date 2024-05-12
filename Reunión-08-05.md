@@ -1,1 +1,0 @@
-El equipo se reune para decidir mejoras, consutlar avances en el proyecto y salvar dudas con respecto a las mejoras.
