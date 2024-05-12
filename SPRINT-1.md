@@ -5,3 +5,7 @@ Nos reunimos para definir las tareas y asignar responsabilidades. Durante la reu
 
 (09. 05)
 Nos reunimos para revisar el progreso del proyecto y ajustar nuestro plan de acción según fuera necesario. Durante esta reunión, cada miembro del equipo tuvo la oportunidad de compartir actualizaciones y sugerencias para garantizar que estuviéramos en camino para alcanzar nuestros objetivos.
+
+(12. 05)
+## Reunión de planificación y seguimiento del proyecto
+Nos reunimos para evaluar el progreso del proyecto y realizar ajustes según fuera necesario. Durante esta reunión de seguimiento, cada miembro del equipo compartió actualizaciones y sugerencias para asegurarnos de que estuviéramos avanzando de manera efectiva hacia nuestros objetivos.
