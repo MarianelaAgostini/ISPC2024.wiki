@@ -1,1 +1,1 @@
-SPRINT 1
+(08/05) El equipo se reune para tratar las mejoras del proyecto web y organizar la metodología a seguir. 
