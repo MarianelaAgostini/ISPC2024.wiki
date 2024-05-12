@@ -1,3 +1,7 @@
 # Dailys
 
-(02. 05) Nos reunimos para definir las tareas y asignar responsabilidades. Durante la reunión, abordamos los objetivos del proyecto y establecimos un plan de acción detallado. Todos los miembros del equipo participaron activamente compartiendo sus ideas y contribuyendo al proceso de planificación. Se definieron claramente los plazos y se asignaron las tareas correspondientes a cada miembro del equipo para garantizar una ejecución eficiente y coordinada del proyecto.
+(02. 05) 
+Nos reunimos para definir las tareas y asignar responsabilidades. Durante la reunión, abordamos los objetivos del proyecto y establecimos un plan de acción detallado. Todos los miembros del equipo participaron activamente compartiendo sus ideas y contribuyendo al proceso de planificación. Se definieron claramente los plazos y se asignaron las tareas correspondientes a cada miembro del equipo para garantizar una ejecución eficiente y coordinada del proyecto.
+
+(09. 05)
+Nos reunimos para revisar el progreso del proyecto y ajustar nuestro plan de acción según fuera necesario. Durante esta reunión, cada miembro del equipo tuvo la oportunidad de compartir actualizaciones y sugerencias para garantizar que estuviéramos en camino para alcanzar nuestros objetivos.
