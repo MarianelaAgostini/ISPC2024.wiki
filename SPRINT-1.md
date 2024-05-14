@@ -11,3 +11,7 @@ Nos reunimos para revisar el progreso del proyecto y ajustar nuestro plan de acc
 (12. 05)
 ## Reunión de planificación y seguimiento del proyecto
 Nos reunimos para evaluar el progreso del proyecto y realizar ajustes según fuera necesario. Durante esta reunión de seguimiento, cada miembro del equipo compartió actualizaciones y sugerencias para asegurarnos de que estuviéramos avanzando de manera efectiva hacia nuestros objetivos.
+
+(13. 05)
+## Reunión para organizar exposición grupal
+El grupo se reune para acordar horario de reunión sollicitado por la profesora de Practicas Profesionalizantes. Quedamos de acuerdo en exponer el día viernes 17/05/2024 a las 19:30hs.
