@@ -1,1 +1,0 @@
-- El grupo se reune para acordar horario de reunión sollicitado por la profesora de Practicas Profesionalizantes. Quedamos de acuerdo en exponer el día viernes 17/05/2024 a las 19:30hs.
