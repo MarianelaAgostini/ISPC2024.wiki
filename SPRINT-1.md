@@ -15,3 +15,7 @@ Nos reunimos para evaluar el progreso del proyecto y realizar ajustes según fue
 (13. 05)
 ## Reunión para organizar exposición grupal
 El grupo se reune para acordar horario de reunión sollicitado por la profesora de Practicas Profesionalizantes. Quedamos de acuerdo en exponer el día viernes 17/05/2024 a las 19:30hs.
+
+(13. 5) 
+## Reunión cierrre de sprint
+El grupo se reunió para terminar consideraciones finales del cierre de sprint.
