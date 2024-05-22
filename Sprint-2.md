@@ -1,1 +1,1 @@
-Deilys
+Dailys
