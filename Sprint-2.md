@@ -11,3 +11,6 @@
 
 (01. 06)
 ## Instrucciones sobre cómo se documentarán los puntos discutidos y las decisiones tomadas durante la reunión
+
+(03. 06)
+## El grupo se reunió para terminar consideraciones finales del cierre de sprint 2 y de proyecto.
