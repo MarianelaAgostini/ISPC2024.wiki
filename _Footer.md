@@ -1,0 +1,1 @@
+Instrucciones sobre cómo se documentarán los puntos discutidos y las decisiones tomadas durante la reunión
