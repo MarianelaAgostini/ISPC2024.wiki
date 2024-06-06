@@ -1,5 +1,5 @@
 
-![image](https://github.com/MarianelaAgostini/ISPC2024/assets/69012047/d772beae-286e-4a1d-b49b-fd0ca177d9f6)
+![image](https://github.com/MarianelaAgostini/ISPC2024/assets/69012047/a07cf284-6c7b-4b94-8acb-87d44c0d79cb)
 
 
 
