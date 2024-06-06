@@ -5,3 +5,6 @@
 
 (23. 05)
 ## El equipo se reune para designar tareas.
+
+(29. 05)
+## Se lleva a cabo una reunión de seguimiento donde se revisa el progreso de las tareas asignadas. Se identifican posibles obstáculos y se proponen soluciones para mantener el proyecto en marcha según lo planeado.
